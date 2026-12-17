@@ -1,2 +1,8 @@
 program.exe
 02_Sigscan_CPP/.idea/
+# DLL project build files
+*.exe
+*.dll
+*.a
+*.o
+*.obj
